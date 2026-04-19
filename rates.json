@@ -1,0 +1,36 @@
+{
+  "rounds": {
+    "593038": {
+      "heavy": 1.0,
+      "standard": 0.94,
+      "packet": 0.71,
+      "postable": 0.56,
+      "small_packet": 0.65
+    },
+    "596434": {
+      "small_packet": 0.83,
+      "postable": 0.72,
+      "packet": 0.9,
+      "standard": 1.2,
+      "heavy": 1.2,
+      "heavy_large": 1.2,
+      "hanging_garment": 1.2,
+      "parcels": 1.2,
+      "collections": 0.74
+    },
+    "598208": {
+      "postable": 0.56,
+      "small_packet": 0.64,
+      "packet": 0.7,
+      "standard": 0.93,
+      "parcels": 0.93,
+      "hanging_garment": 0.93,
+      "heavy": 1.0,
+      "heavy_large": 1.0,
+      "small_catalogue": 0.7,
+      "medium_catalogue": 0.84,
+      "collections": 0.74
+    }
+  },
+  "notes": "Rates keyed by round number. 596434 updated to new rates confirmed from P1 invoice (effective ~2026-03-28). 598208 on SE+ rates effective 2026-02-28. Collections rate 0.74 confirmed for both rounds (2026-03-03)."
+}

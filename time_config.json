@@ -1,0 +1,23 @@
+{
+  "api_key": "a86e5acabd7eaeb40c4ec0b0233c0a40e4b1869d4e70db1f",
+  "depot": {
+    "name": "Evri Crewe Depot",
+    "address": "Orion Way, Orion Park, Crewe CW1 6NG",
+    "lat": 53.087617,
+    "lon": -2.410197,
+    "radius_metres": 200
+  },
+  "home": {
+    "name": "Home",
+    "address": "McKelvey Way, Audlem, CW3 0FJ",
+    "lat": 52.9967295,
+    "lon": -2.5093338,
+    "radius_metres": 150
+  },
+  "tracking": {
+    "model": "first_delivery_to_last_delivery",
+    "events": ["first_delivery", "last_delivery", "break_start", "break_end"],
+    "deductions": "explicit_breaks_only",
+    "note": "Clock runs from first_delivery to last_delivery. Only explicit break_start/break_end pairs are deducted. No fixed deductions."
+  }
+}

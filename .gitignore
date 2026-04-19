@@ -1,0 +1,30 @@
+# Environment and credentials
+.env
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Scraped data
+scraped_*.json
+barcode_index.json
+earnings_log.json
+bulk_import_results.json
+
+# Logs
+logs/
+capture_log.jsonl
+
+# Screenshots and temp files
+/tmp/
+*.png
+*.xml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
